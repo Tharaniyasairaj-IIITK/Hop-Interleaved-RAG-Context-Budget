@@ -20,7 +20,7 @@ fixed context of $B$ passages with a round-robin (hop-interleaved) selector. It 
 * **Separation (Proposition 3).** For every *k* there is an instance on which single-step top-*k* BM25 misses a gold passage and the algorithm achieves full coverage.
 * **Order invariance (Proposition 5).** Answers are invariant to the order of the routed evidence for equivariant routing, with a total-variation bound for approximate invariance.
 * **Cost.** Running time *O(H(S + K log K + L))* per question; 0.06–0.23 s per question on two CPU cores.
-* **Real-data gains.** On 3,000 real questions (HotpotQA, 2WikiMultihopQA, MuSiQue), average Recall@5 rises from **61.2 to 68.7**; the coverage theorem is confirmed on all 9,000 question–budget pairs (0 violations).
+* **Performance on Real-data.** On 3,000 real questions (HotpotQA, 2WikiMultihopQA, MuSiQue), average Recall@5 rises from **61.2 to 68.7**; the coverage theorem is confirmed on all 9,000 question–budget pairs (0 violations).
 * **Distractor robustness.** Enlarging each corpus up to 4.5× with natural passages lowers Recall@5 by at most 2.4 points; the advantage over BM25 is retained (+6.8 vs. +7.5).
 
 ## Key results
